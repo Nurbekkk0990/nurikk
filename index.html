@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tourism</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #628F72;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+      color: #fff;
+    }
+
+    header .phone {
+      font-weight: bold;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    .zxc {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      background: #f9f9f9;
+      gap: 20px;
+    }
+
+    .zxc .image {
+      width: 100%;
+      max-width: 500px;
+      height: 300px;
+      background-image: url('tourism.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border-radius: 10px;
+    }
+
+    .zxc .text {
+      max-width: 500px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .zxc h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .zxc p {
+      font-size: 16px;
+    }
+
+    .akcia {
+      padding: 40px 20px;
+      text-align: center;
+      color: #000;
+      background: #628F72;
+    }
+
+    .akcia h2 {
+      font-size: 24px;
+      color: #fff;
+    }
+
+    .akcia p {
+      font-size: 16px;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .asd, .deta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      text-align: center;
+      background: #628F72;
+    }
+
+    .asd a, .deta a {
+      display: inline-block;
+      width: 150px;
+      background: #162F1E;
+      padding: 20px;
+      border-radius: 8px;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .asd a:hover, .deta a:hover {
+      background: #274d34;
+    }
+
+    .deta {
+      margin-top: 40px;
+    }
+
+    .deta .item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 180px;
+    }
+
+    .deta .item img {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 15px;
+      object-fit: contain;
+    }
+
+    .qwe {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .qwe button {
+      background: #162F1E;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .qwe button:hover {
+      background: #274d34;
+    }
+
+    .form {
+      padding: 40px 20px;
+      background: #f9f9f9;
+    }
+
+    .form h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form form {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .form input, .form textarea {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    .form button {
+      background: #162F1E;
+      border: none;
+      padding: 15px;
+      color: #fff;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+      transition: background 0.3s;
+      font-size: 16px;
+    }
+
+    .form button:hover {
+      background: #274d34;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 20px;
+      color: #fff;
+    }
+
+    /* Адаптив под телефоны */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      header h1 {
+        font-size: 20px;
+      }
+
+      header .phone {
+        font-size: 14px;
+        margin-top: 10px;
+      }
+
+      .zxc {
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      .zxc .image,
+      .zxc .text {
+        width: 100%;
+        text-align: center;
+      }
+
+      .asd a, .deta a {
+        width: 100%;
+        max-width: 250px;
+      }
+
+      .deta {
+        padding: 20px 10px;
+        gap: 20px;
+      }
+
+      .deta .item {
+        max-width: 100%;
+      }
+
+      .deta .item img {
+        width: 48px;
+        height: 48px;
+      }
+
+      .qwe button {
+        width: 100%;
+        font-size: 16px;
+        padding: 12px;
+      }
+
+      .form {
+        padding: 20px 10px;
+      }
+
+      .form input, .form textarea {
+        font-size: 14px;
+        padding: 8px;
+      }
+
+      .form button {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tourism</h1>
+    <div class="phone">8-800-000-000</div>
+  </header>
+
+  <section class="zxc">
+    <div class="image"></div>
+    <div class="text">
+      <h2>Путешествие начинается здесь!</h2>
+      <p>Забронируйте свой тур и отправьтесь навстречу приключениям уже сегодня.</p>
+    </div>
+  </section>
+
+  <section class="akcia">
+    <h2>Специальная акция</h2>
+    <p>Горящие туры! Только до конца недели скидки до 40% на популярные направления. Успейте забронировать</p>
+    <section class="asd">
+      <a href="#form">Акция 1</a>
+      <a href="#form">Акция 2</a>
+      <a href="#form">Акция 3</a>
+      <a href="#form">Акция 4</a>
+    </section>
+  </section>
+
+  <section class="deta">
+    <div class="item">
+      <img src="oformlenie1.png" alt="Форма оформления" />
+      <a href="#form">Быстрое оформление онлайн</a>
+    </div>
+    <div class="item">
+      <img src="buy2.png" alt="Оплата" />
+      <a href="#form">Удобная оплата любым способом</a>
+    </div>
+    <div class="item">
+      <img src="massangers.png" alt="Поддержка" />
+      <a href="#form">Поддержка в WhatsApp и Telegram</a>
+    </div>
+  </section>
+
+  <section class="qwe">
+    <button onclick="document.getElementById('form').scrollIntoView({behavior: 'smooth'})">
+      Заказать сейчас
+    </button>
+  </section>
+
+  <section class="form" id="form">
+    <h2>Оставьте заявку</h2>
+    <form>
+      <input type="text" placeholder="Ваше имя" required />
+      <input type="tel" placeholder="Телефон" required />
+      <textarea placeholder="Комментарий"></textarea>
+      <button type="submit">Отправить</button>
+    </form>
+  </section>
+<footer>
+    <p>2025 Tourism. Все права защищены.</p>
+  </footer>
+</body>
+</html>
